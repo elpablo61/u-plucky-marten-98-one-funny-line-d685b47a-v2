@@ -1,0 +1,1 @@
+{"description":"One Funny Line — a single micro-anecdote for the make.fun bounty","engines":{"node":">=22"},"license":"MIT","name":"u-plucky-marten-98-one-funny-line-d685b47a-v2","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
